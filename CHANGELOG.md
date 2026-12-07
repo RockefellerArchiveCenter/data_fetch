@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.0.14](https://github.com/RockefellerArchiveCenter/data_fetch/compare/v1.0.13...v1.0.14) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Scheduled dependency updates ([2aaac44](https://github.com/RockefellerArchiveCenter/data_fetch/commit/2aaac44b8c443b86ed3f94949397939ff0b0681a))
+* **deps:** Scheduled dependency updates ([2aaac44](https://github.com/RockefellerArchiveCenter/data_fetch/commit/2aaac44b8c443b86ed3f94949397939ff0b0681a))
+* **deps:** Scheduled dependency updates ([0fc2bd4](https://github.com/RockefellerArchiveCenter/data_fetch/commit/0fc2bd407167788eca2acf81f866bb122be1d692))
+* **deps:** Scheduled dependency updates ([0fc2bd4](https://github.com/RockefellerArchiveCenter/data_fetch/commit/0fc2bd407167788eca2acf81f866bb122be1d692))
+* **deps:** Scheduled dependency updates ([100196e](https://github.com/RockefellerArchiveCenter/data_fetch/commit/100196e3f0c4440b1feae2c4f848c537e2a66a6c))
+
 ## [1.0.13](https://github.com/RockefellerArchiveCenter/data_fetch/compare/v1.0.12...v1.0.13) (2026-11-19)
 
 
